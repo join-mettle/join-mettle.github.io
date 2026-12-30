@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mettle Sales</title>
+<meta name="description" content="Mettle is a door-to-door sales team. Pest control with Hawx, fiber internet with Gainz. Apply in about a minute.">
+<meta property="og:title" content="Mettle Sales">
+<meta property="og:description" content="Find out what you’re made of. Door-to-door sales with Hawx and Gainz.">
+<meta name="theme-color" content="#cf3512">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Cpath fill='%23cf3512' d='M0 0h34v34H0z'/%3E%3Cpath fill='%23fff' d='M5 28V6h7l5 9 5-9h7v22h-7V17l-5 8-5-8v11z'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{--hot:#cf3512;--deep:#4a1007;--ink:#1b1311;--steel:#dde2e5;--mid:#5b5250}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,68px)}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:22px;line-height:1.15}
+p{margin:0;max-width:62ch}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+section>.in{padding-block:clamp(52px,7vw,96px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border:0;border-radius:4px;background:#fff;color:var(--ink);font:700 17px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--steel)}
+.btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{background:var(--deep)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.hot{background:var(--hot);color:#fff}
+nav{display:flex;align-items:center;gap:26px;padding-block:18px}
+nav a{text-decoration:none;font-weight:600;padding-block:10px}nav a:hover{text-decoration:underline}
+nav .logo{margin-right:auto;display:flex;align-items:center;gap:10px;font-size:25px;font-weight:800;font-stretch:125%;letter-spacing:-.03em;text-decoration:none!important}
+nav .btn{min-height:44px;padding:8px 18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:5vw;align-items:end}
+.hero>div{align-self:center;padding-block:36px 64px;display:grid;gap:24px;justify-items:start}
+.hero p{font-size:20px;max-width:42ch}
+.hero svg{display:block;width:100%;max-height:660px;overflow:visible}
+.row{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+#meaning{background:var(--ink);color:#fff}
+.def{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 6vw;align-items:center}
+.word{font-size:clamp(58px,10vw,128px);font-weight:800;font-stretch:125%;letter-spacing:-.05em;line-height:1}
+.pos{color:var(--steel);font-size:19px;margin-top:10px}
+.def blockquote{margin:0 0 20px;font-size:clamp(23px,2.7vw,33px);line-height:1.28;font-weight:600}
+.def .o{color:var(--steel)}
+.lead{margin:16px 0 40px;font-size:19px;color:var(--mid)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.co{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;gap:20px}
+.co.p{background:var(--steel)}.co.f{background:var(--deep);color:#fff}
+.co h3{font-size:clamp(25px,2.7vw,34px)}
+.co dl{margin:0;display:grid;gap:14px}
+.co dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px;align-items:center;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);padding-top:14px}
+.co dt{font-size:clamp(28px,3.3vw,42px);font-weight:800;font-stretch:125%;letter-spacing:-.03em;line-height:1}
+.co dd{margin:0;line-height:1.35}
+.co small{font-size:14px;margin-top:auto}
+#start{background:var(--steel)}
+ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+ol li{border-top:6px solid var(--hot);padding-top:18px}ol p{margin-top:8px}
+#reps .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px;margin-top:36px}
+#reps figure{margin:0}#reps img{width:100%;aspect-ratio:4/5;object-fit:cover}
+#reps b{display:block;font-size:20px;margin-top:10px}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:32px 6vw}
+details{border-top:1px solid #c9c4c2;padding-block:4px}details:last-child{border-bottom:1px solid #c9c4c2}
+summary{cursor:pointer;font-weight:700;font-size:19px;padding-block:14px}details p{padding-bottom:18px}
+.join{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px 6vw;align-items:start}
+.join p{margin-top:18px;font-size:19px}
+form{background:#fff;color:var(--ink);padding:clamp(22px,3.2vw,40px);display:grid;gap:20px}
+label,legend{font-weight:700}
+input:not([type=radio],[type=checkbox]),select{display:block;width:100%;min-height:50px;margin-top:6px;padding:10px 14px;border:2px solid #8b8381;border-radius:4px;background:#fff;color:var(--ink);font:17px Archivo,Arial,sans-serif}
+input:focus,select:focus{outline:3px solid var(--hot);outline-offset:1px}
+fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+legend{margin-bottom:6px}
+fieldset label{position:relative;display:grid;place-items:center;text-align:center;min-height:50px;border:2px solid #8b8381;border-radius:4px;cursor:pointer;line-height:1.15;padding:6px}
+fieldset input{position:absolute;opacity:0}
+fieldset label:has(:checked){background:var(--ink);border-color:var(--ink);color:#fff}
+fieldset label:has(:focus-visible){outline:3px solid var(--hot);outline-offset:2px}
+.ok{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;font-size:14px;line-height:1.45}
+.ok input{width:22px;height:22px;margin:0;accent-color:var(--hot)}
+.trap{position:absolute;left:-9999px}
+#msg{margin:0;font-size:16px;font-weight:600}#msg:empty{display:none}
+footer{background:var(--ink);color:#fff;font-size:15px}
+footer .in{padding-block:36px;display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
+[hidden]{display:none!important}
+@media(max-width:860px){.def,.faq,.join,.two{grid-template-columns:minmax(0,1fr)}ol{grid-template-columns:repeat(2,minmax(0,1fr))}nav a:not(.logo,.btn){display:none}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero>div{padding-block:22px 30px;gap:20px}.hero svg{height:min(105vw,480px);overflow:hidden;width:calc(100% + 2*max(5vw,18px));margin-inline:calc(-1*max(5vw,18px))}ol{grid-template-columns:minmax(0,1fr)}.hero p{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hot" id="top">
+<div class="in">
+<nav aria-label="Main">
+<a class="logo" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M2 31V3h8l7 12 7-12h8v28h-8V17l-7 11-7-11v14z" fill="#fff"/></svg>Mettle</a>
+<a href="#meaning">The name</a><a href="#backing">Who we sell for</a><a href="#start">How it works</a><a href="#faq">Questions</a>
+<a class="btn" href="#join">Apply</a>
+</nav>
+<div class="hero">
+<div>
+<h1>Find out what you’re made of.</h1>
+<p>Mettle is a door-to-door sales team. We sell pest control with Hawx and fiber internet with Gainz, and we train people who have never knocked a door.</p>
+<div class="row"><a class="btn" href="#join">Apply in a minute</a><a href="#backing">See who’s behind us</a></div>
+</div>
+<svg viewBox="0 0 520 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A dark red front door with a steel knocker shaped like the letter M">
+<defs>
+<linearGradient id="st" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#b9c1c6"/><stop offset="1" stop-color="#7d878d"/></linearGradient>
+<linearGradient id="dr" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6e190b"/><stop offset="1" stop-color="#3b0c05"/></linearGradient>
+<radialGradient id="gl"><stop stop-color="#ffd9a8" stop-opacity=".75"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M0 60H1400M0 120H1400M0 180H1400M0 240H1400M0 300H1400M0 360H1400M0 420H1400M0 480H1400M0 540H1400" stroke="#a92a0d" stroke-width="3"/>
+<circle cx="52" cy="210" r="150" fill="url(#gl)"/>
+<path d="M430 40h32v560h-32z" fill="#9c260b"/>
+<path d="M90 20h340v580H90z" fill="#fff"/><path d="M90 20h340v22H90z" fill="#dde2e5"/>
+<path d="M118 56h284v544H118z" fill="#2b0803"/><path d="M126 64h268v536H126z" fill="url(#dr)"/>
+<g fill="#4a1007" stroke="#8a2511" stroke-width="3"><path d="M152 92h100v96H152zM268 92h100v96H268zM152 378h100v176H152zM268 378h100v176H268z"/></g>
+<path d="M152 92h100M268 92h100M152 378h100M268 378h100" stroke="#250602" stroke-width="7"/>
+<path d="M200 352V226h32l32 54 32-54h32v126h-32v-66l-32 50-32-50v66z" fill="#250602"/>
+<path d="M192 342V216h32l32 54 32-54h32v126h-32v-66l-32 50-32-50v66z" fill="url(#st)"/>
+<path d="M194 340V218h29l33 56 33-56h29" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="208" cy="230" r="5" fill="#5f696f"/><circle cx="304" cy="230" r="5" fill="#5f696f"/>
+<path d="M364 306h16v62h-16z" fill="url(#st)"/><circle cx="372" cy="322" r="13" fill="url(#st)" stroke="#5f696f" stroke-width="2"/>
+<path d="M36 176h32l9 58H27z" fill="#ffe9c9"/><path d="M30 166h44l8 14H22zM25 234h54v9H25zM48 140h8v28h-8z" fill="#2b0803"/>
+<path d="M60 600h400v18H60z" fill="#dde2e5"/><path d="M20 618h480v22H20z" fill="#aeb7bc"/>
+<path d="M160 588h200l22 15H138z" fill="#1b1311"/>
+</svg>
+</div>
+</div>
+</header>
+
+<main>
+<section id="meaning"><div class="in def">
+<div><h2 class="word">mettle</h2><p class="pos">noun, said like “metal”</p></div>
+<div><blockquote>The spirit and resilience to keep going when something gets hard.</blockquote>
+<p class="o">The word started out as another spelling of metal: the stuff a person is made of. You find out what yours is on a hot afternoon, after a dozen people say no, when you walk up to the next door anyway.</p></div>
+</div></section>
+
+<section id="backing"><div class="in">
+<h2>We’re new. The companies we sell for aren’t.</h2>
+<p class="lead">You represent real services from companies you can look up. Here is what each one has put on the record.</p>
+<div class="two">
+<article class="co p"><h3>Pest control with Hawx</h3><p>A home service people already understand, sold face to face.</p>
+<dl><div><dt>2013</dt><dd>founded in Utah</dd></div><div><dt>1M</dt><dd>services performed by 2020</dd></div><div><dt>14</dt><dd>states served as of October 2025</dd></div></dl>
+<small>Source: <a href="https://hawxpestcontrol.com/about/history/">Hawx company history</a> and <a href="https://markets.financialcontent.com/pennwell.hydroworld/article/marketersmedia-2025-10-14-hawx-services-celebrates-serving-14-states-across-nationwide">October 2025 announcement</a></small></article>
+<article class="co f"><h3>Fiber internet with Gainz</h3><p>Faster home internet, offered street by street as new lines go in.</p>
+<dl><div><dt>445</dt><dd>reps in 2026, up from 50</dd></div><div><dt>$8M+</dt><dd>fiber revenue in 2026, as of November</dd></div><div><dt>14</dt><dd>named providers, including Verizon Fios, Frontier and Ziply Fiber</dd></div></dl>
+<small>Source: <a href="https://www.accessnewswire.com/newsroom/en/business-and-professional-services/gainz-marketing-grows-from-50-to-445-reps-in-2026-as-fiber-inter-1247763">Gainz announcement, November 2026</a></small></article>
+</div></div></section>
+
+<section id="reps" hidden><div class="in"><h2>The people on the team</h2><div class="grid"></div></div></section>
+
+<section id="start"><div class="in">
+<h2>From applying to your first door</h2>
+<ol>
+<li><h3>Apply</h3><p>Send your name, number and which product interests you.</p></li>
+<li><h3>Talk</h3><p>We call you. Ask anything, including how pay works.</p></li>
+<li><h3>Train</h3><p>Learn the product and the pitch, then practice it out loud.</p></li>
+<li><h3>Knock</h3><p>Go out with someone experienced before you go out alone.</p></li>
+</ol></div></section>
+
+<section id="faq"><div class="in faq">
+<h2>Before you apply</h2>
+<div>
+<details open><summary>Do I need sales experience?</summary><p>No. If you can hold a conversation and take a no without quitting, we can teach the rest.</p></details>
+<details><summary>How does pay work?</summary><p>Pay is commission-based, so it depends on what you sell. We go through the pay scale with you before you sign anything.</p></details>
+<details><summary>Pest control or fiber?</summary><p>Pick whichever sounds better, or choose “Not sure” and we’ll talk through both on the call.</p></details>
+<details><summary>What is the work really like?</summary><p>You’re outside, on your feet, and you hear no far more than yes. It’s hard. That’s where the name comes from.</p></details>
+</div></div></section>
+
+<section class="hot" id="join"><div class="in join">
+<div><h2>Show us your mettle.</h2><p>Five quick answers. A real person from the team will get back to you.</p><p id="direct" hidden></p></div>
+<form id="apply">
+<label for="name">Your name<input id="name" name="name" autocomplete="name" required maxlength="100"></label>
+<label for="phone">Mobile number<input id="phone" name="phone" type="tel" autocomplete="tel" required minlength="10" maxlength="25"></label>
+<label for="city">City and state<input id="city" name="city" autocomplete="address-level2" required maxlength="100"></label>
+<fieldset><legend>What do you want to sell?</legend>
+<label for="t1"><input id="t1" type="radio" name="team" value="Pest control" required>Pest control</label>
+<label for="t2"><input id="t2" type="radio" name="team" value="Fiber">Fiber</label>
+<label for="t3"><input id="t3" type="radio" name="team" value="Not sure">Not sure</label></fieldset>
+<label for="exp">Sales experience<select id="exp" name="experience" required><option value="">Choose one</option><option>None yet</option><option>Some sales</option><option>One door-to-door season</option><option>Two or more seasons</option></select></label>
+<div class="trap" aria-hidden="true"><input name="_gotcha" id="website" tabindex="-1" autocomplete="off"></div>
+<label class="ok" for="consent"><input id="consent" name="consent" type="checkbox" value="yes" required><span>Mettle may call or text me about joining the team. Message and data rates may apply. I can reply STOP at any time.</span></label>
+<button class="btn dark" id="send">Send my application</button>
+<p id="msg" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="in"><span>Mettle. Door-to-door sales, pest control and fiber.</span><span id="foot">Hawx and Gainz are the names of their respective owners.</span></div></footer>
+
+<script>
+{
+/* EDIT THESE. Anything left empty stays hidden on the page. */
+const SETTINGS = {
+  formUrl: 'https://script.google.com/macros/s/AKfycbwCDKYtX0Qc86qQKg5HNZxrcfwrjuWuU5xdQGVxn6fYggkHOlNc4hoNt8TS6DXTOXAY/exec',     // the Google Apps Script web app URL, ending in /exec
+  phone: '',       // number recruits can text
+  instagram: '',   // handle without the @
+  reps: []         // real people only: {name:'', note:'', photo:'photos/file.jpg'}
+};
+const $ = s => document.querySelector(s);
+const link = (href, text) => Object.assign(document.createElement('a'), {href, textContent: text});
+const direct = $('#direct');
+if (SETTINGS.phone) direct.append('Rather text? ', link('sms:' + SETTINGS.phone.replace(/[^\d+]/g, ''), SETTINGS.phone), '. ');
+if (SETTINGS.instagram) direct.append('Or message ', link('https://ig.me/m/' + SETTINGS.instagram, '@' + SETTINGS.instagram), ' on Instagram.');
+direct.hidden = !direct.childNodes.length;
+for (const r of SETTINGS.reps) {
+  const f = document.createElement('figure'), b = document.createElement('b');
+  b.textContent = r.name;
+  if (r.photo) f.append(Object.assign(new Image(), {src: r.photo, alt: r.name}));
+  f.append(b, r.note || '');
+  $('#reps .grid').append(f);
+  $('#reps').hidden = false;
+}
+const form = $('#apply'), msg = $('#msg'), send = $('#send');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (!SETTINGS.formUrl) { msg.textContent = 'This is a preview, so nothing was sent. Applications aren’t connected yet.'; return; }
+  send.disabled = true; msg.textContent = 'Sending…';
+  try {
+    const r = await fetch(SETTINGS.formUrl, {method: 'POST', body: new URLSearchParams(new FormData(form))});
+    if (!r.ok || !(await r.json()).ok) throw 0;
+    form.reset(); msg.textContent = 'Got it. We’ll be in touch soon.';
+  } catch { msg.textContent = 'That didn’t go through. Your answers are still here, so please try again.'; }
+  send.disabled = false;
+});
+}
+</script>
+</body>
+</html>
